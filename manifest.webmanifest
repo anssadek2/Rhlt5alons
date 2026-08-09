@@ -1,0 +1,17 @@
+{
+  "name": "رحلة الأنس",
+  "short_name": "رحلة الأنس",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#062a22",
+  "background_color": "#031f19",
+  "icons": [
+    {
+      "src": "assets/logo.jpg",
+      "sizes": "any",
+      "type": "image/jpeg"
+    }
+  ]
+}
