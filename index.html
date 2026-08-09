@@ -3,174 +3,104 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>رحلة الأنس | تطبيقك الإسلامي الشامل</title>
-<meta name="description" content="رحلة الأنس - تطبيق إسلامي شامل للقرآن والأذكار والسيرة النبوية والمسابقات الدينية.">
+<meta name="description" content="رحلة الأنس - تطبيق ديني شامل">
+<title>رحلة الأنس | تطبيقك الديني الشامل</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:"Tahoma","Arial",sans-serif;
-  background:#031f19;
-  color:#fff;
-  line-height:1.8;
-  overflow-x:hidden;
-}
-a{color:inherit;text-decoration:none}
-.container{width:min(1100px,90%);margin:auto}
-header{
-  position:sticky;top:0;z-index:20;
-  background:rgba(3,31,25,.94);
-  backdrop-filter:blur(12px);
-  border-bottom:1px solid rgba(218,176,76,.25);
-}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px}
-.brand img{width:48px;height:48px;border-radius:13px;object-fit:cover;border:1px solid #d8ad52}
-nav{display:flex;gap:25px;font-weight:700}
-nav a{opacity:.9}
-nav a:hover{color:#e7c36d}
-.hero{
-  min-height:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:45px;
-  align-items:center;padding:55px 0 65px;
-  background:
-    radial-gradient(circle at 15% 20%,rgba(221,177,74,.18),transparent 28%),
-    radial-gradient(circle at 90% 70%,rgba(23,120,91,.25),transparent 35%);
-}
-.hero-logo{width:105px;height:105px;border-radius:30px;object-fit:cover;border:2px solid #d8ad52;box-shadow:0 15px 50px rgba(0,0,0,.4)}
-h1{font-size:clamp(38px,4.2vw,58px);line-height:1.15;margin:20px 0 12px}
-.gold{color:#e5bd63}
-.hero p{font-size:18px;color:#d9e5df;max-width:620px}
-.buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-.btn{
-  padding:13px 24px;border-radius:14px;font-weight:800;
-  border:1px solid #d8ad52;background:#d8ad52;color:#10231d;
-}
-.btn.alt{background:transparent;color:#fff}
-.hero-image{width:100%;max-width:500px;margin:auto}
-.hero-image img{
-  width:100%;max-height:610px;object-fit:contain;border-radius:28px;
-  border:1px solid rgba(216,173,82,.5);box-shadow:0 30px 80px rgba(0,0,0,.5)
-}
-section{padding:90px 0}
-.section-title{text-align:center;margin-bottom:40px}
-.section-title h2{font-size:32px;margin-bottom:8px}
-.section-title p{color:#b9cbc3}
-.features{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.card{
-  background:linear-gradient(145deg,rgba(18,65,54,.92),rgba(6,38,31,.92));
-  border:1px solid rgba(216,173,82,.2);border-radius:20px;padding:24px;
-}
-.card h3{color:#e6c36f;margin-bottom:8px}
-.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-.gallery figure{
-  background:#082a22;border:1px solid rgba(216,173,82,.22);border-radius:22px;overflow:hidden
-}
-.gallery img{display:block;width:100%;height:auto}
-.gallery figcaption{padding:16px 20px;color:#e8eee9;font-weight:700}
-.cta{
-  text-align:center;background:linear-gradient(135deg,#0c493a,#08261f);
-  border:1px solid rgba(216,173,82,.3);border-radius:30px;padding:55px 25px;
-}
-footer{border-top:1px solid rgba(216,173,82,.2);padding:35px 0;text-align:center;color:#9fb4ab}
-@media(max-width:900px){
-  .hero{grid-template-columns:1fr;padding-top:40px;text-align:center}
-  .hero > div:first-child{display:flex;flex-direction:column;align-items:center}
-  .hero-image{max-width:560px}
-  .features{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:600px){
-  nav{display:none}
-  .features,.gallery{grid-template-columns:1fr}
-  section{padding:60px 0}
-  .hero p{font-size:17px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#062c25;color:#fff;line-height:1.7}
+img{max-width:100%;display:block}a{text-decoration:none;color:inherit}
+.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(4,35,29,.96);border-bottom:1px solid rgba(218,177,70,.35);backdrop-filter:blur(8px)}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;font-size:24px}
+.brand img{width:48px;height:48px;object-fit:cover;border-radius:12px;border:1px solid #d6ae48}
+nav{display:flex;gap:28px;align-items:center}nav a{font-size:16px;color:#f4efe2}
+nav a:hover{color:#e7bf5b}.menu{display:none;background:none;border:1px solid #806b37;color:#fff;border-radius:8px;padding:7px 10px;font-size:20px}
+.hero{padding:55px 0 70px}.hero-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}
+.hero-copy{text-align:right}.kicker{color:#dfb957;font-size:18px;font-weight:bold;margin-bottom:8px}
+h1{font-size:clamp(38px,5vw,64px);line-height:1.15;margin:0 0 14px}.hero-copy h1 span{color:#e3b74e}
+.lead{font-size:20px;color:#d9dfda;max-width:570px;margin:0 0 25px}
+.buttons{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:12px 22px;border-radius:30px;border:1px solid #d5ac49;font-weight:bold}
+.btn.primary{background:#d5ac49;color:#092d26}.btn.secondary{background:transparent;color:#fff}
+.hero-image{width:100%;max-width:570px;margin:auto;border-radius:22px;overflow:hidden;border:1px solid rgba(218,177,70,.65);box-shadow:0 20px 55px rgba(0,0,0,.35);background:#0a3a31}
+.hero-image img{width:100%;height:auto;object-fit:contain}
+section{padding:70px 0}.section-title{text-align:center;margin-bottom:38px}
+.section-title h2{font-size:34px;margin:0 0 8px}.section-title p{margin:0;color:#cbd5d0}.gold{color:#e3bb58}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#0b392f;border:1px solid rgba(218,177,70,.3);border-radius:18px;overflow:hidden;transition:.2s}
+.card:hover{transform:translateY(-4px);border-color:#d5ac49}.card img{width:100%;height:300px;object-fit:cover}
+.card-body{padding:18px}.card h3{margin:0 0 7px;font-size:21px;color:#f1d27e}.card p{margin:0;color:#d2dad6}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.feature.reverse .feature-text{order:2}.feature.reverse .feature-image{order:1}
+.feature-text h2{font-size:35px;margin:0 0 12px}.feature-text p{color:#d3dcd8;font-size:18px}
+.list{padding:0;margin:20px 0 0;list-style:none}.list li{margin:10px 0;color:#e9ece9}
+.list li::before{content:"✓";color:#e0b84f;font-weight:bold;margin-left:9px}
+.feature-image{border-radius:20px;overflow:hidden;border:1px solid rgba(218,177,70,.45);background:#0a382f}
+.feature-image img{width:100%;height:auto;object-fit:contain}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.gallery figure{margin:0;background:#0b392f;border-radius:18px;overflow:hidden;border:1px solid rgba(218,177,70,.28)}
+.gallery img{width:100%;height:auto;object-fit:contain}.gallery figcaption{padding:13px 16px;color:#ead795;font-weight:bold}
+.cta{text-align:center;padding:55px 25px;border-radius:24px;background:linear-gradient(135deg,#0b4437,#062d26);border:1px solid rgba(218,177,70,.45)}
+.cta h2{font-size:34px;margin:0 0 10px}.cta p{color:#d6dfda;margin:0 auto 22px;max-width:700px}
+footer{margin-top:60px;padding:35px 0;border-top:1px solid rgba(218,177,70,.25);color:#bfcac5;text-align:center}
+footer strong{color:#e2bd5c}
+@media(max-width:850px){
+.nav{min-height:66px}nav{display:none;position:absolute;top:66px;right:0;left:0;background:#062c25;padding:15px 5%;border-bottom:1px solid #6f5b31;flex-direction:column;align-items:stretch;gap:0}
+nav.open{display:flex}nav a{padding:10px 0}.menu{display:block}.hero{padding-top:35px}
+.hero-grid,.feature{grid-template-columns:1fr;gap:28px}.feature.reverse .feature-text,.feature.reverse .feature-image{order:initial}
+.cards,.gallery{grid-template-columns:1fr}section{padding:50px 0}.card img{height:auto}
 }
 </style>
 </head>
 <body>
-
-<header>
-  <div class="container nav">
-    <a class="brand" href="#top">
-      <img src="logo.jpg" alt="شعار رحلة الأنس">
-      <span>رحلة الأنس</span>
-    </a>
-    <nav>
-      <a href="#features">المميزات</a>
-      <a href="#screens">واجهات التطبيق</a>
-      <a href="#about">عن التطبيق</a>
-    </nav>
-  </div>
-</header>
+<header><div class="container nav">
+<a class="brand" href="#top"><img src="logo.jpg" alt="شعار رحلة الأنس"><span>رحلة الأنس</span></a>
+<button class="menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav>
+<a href="#top">الرئيسية</a><a href="#features">المميزات</a><a href="#quran">المصحف</a><a href="#seerah">السيرة النبوية</a><a href="#more">مميزات إضافية</a>
+</nav></div></header>
 
 <main id="top">
-  <section class="hero">
-    <div>
-      <img class="hero-logo" src="logo.jpg" alt="رحلة الأنس">
-      <h1>رحلة الأنس<br><span class="gold">رفيقك في رحلتك الإيمانية</span></h1>
-      <p>
-        تطبيق إسلامي شامل يجمع القرآن الكريم، التلاوة والتفسير، الأذكار اليومية،
-        مواقيت الصلاة، السيرة النبوية والمسابقات الدينية في مكان واحد.
-      </p>
-      <div class="buttons">
-        <a class="btn" href="#screens">استكشف التطبيق</a>
-        <a class="btn alt" href="#features">شاهد المميزات</a>
-      </div>
-    </div>
-    <div class="hero-image">
-      <img src="app-home.jpg" alt="واجهة تطبيق رحلة الأنس">
-    </div>
-  </section>
+<section class="hero"><div class="container hero-grid">
+<div class="hero-copy"><div class="kicker">تطبيقك الديني الشامل</div>
+<h1>رحلة الأنس<br><span>رفيقك في رحلتك الإيمانية</span></h1>
+<p class="lead">كل ما يحتاجه المسلم في مكان واحد؛ القرآن الكريم، التلاوات، الأذكار، مواقيت الصلاة، السيرة النبوية والمسابقات الدينية.</p>
+<div class="buttons"><a class="btn primary" href="#features">استكشف المميزات</a><a class="btn secondary" href="#gallery">شاهد صور التطبيق</a></div></div>
+<div class="hero-image"><img src="app-home.jpg" alt="واجهة تطبيق رحلة الأنس"></div>
+</div></section>
 
-  <section id="features">
-    <div class="container">
-      <div class="section-title">
-        <h2>كل ما يحتاجه المسلم في تطبيق واحد</h2>
-        <p>تصميم بسيط ومريح ومجموعة من الأدوات الإسلامية اليومية</p>
-      </div>
-      <div class="features">
-        <div class="card"><h3>📖 القرآن الكريم</h3><p>المصحف الكامل مع التلاوة والتفسير ونسخ الآيات وتكبير وتصغير النص.</p></div>
-        <div class="card"><h3>🎧 10 قراء</h3><p>تجربة استماع مريحة للتلاوات الصوتية واختيار القارئ المناسب.</p></div>
-        <div class="card"><h3>🤲 أذكار يومية</h3><p>أذكار الصباح والمساء والنوم وما بعد الصلاة في مكان واحد.</p></div>
-        <div class="card"><h3>🕌 الصلاة والأذان</h3><p>مواقيت الصلاة والتنبيه للأذان لكل فرض.</p></div>
-        <div class="card"><h3>🌙 رحلة السيرة</h3><p>أسئلة ومراحل تعليمية عن السيرة النبوية بأسلوب تفاعلي.</p></div>
-        <div class="card"><h3>🏆 مسابقات دينية</h3><p>اختبر معلوماتك وتعلّم واربح ضمن تجربة المسابقات.</p></div>
-        <div class="card"><h3>📅 التقويم</h3><p>تقويم هجري وميلادي وأدوات يومية مفيدة.</p></div>
-        <div class="card"><h3>🧮 أدوات إضافية</h3><p>مسبحة إلكترونية، الرقية الشرعية، أسماء الله الحسنى وحاسبة الزكاة.</p></div>
-      </div>
-    </div>
-  </section>
+<section id="features"><div class="container"><div class="section-title"><h2>كل ما تحتاجه <span class="gold">في تطبيق واحد</span></h2><p>تصميم بسيط ومريح للوصول السريع إلى أهم الخدمات.</p></div>
+<div class="cards">
+<article class="card"><img src="quran.jpg" alt="المصحف الكامل"><div class="card-body"><h3>المصحف الكامل</h3><p>تلاوة وتفسير، مع خيارات الاستماع والنسخ والتكبير والتصغير.</p></div></article>
+<article class="card"><img src="seerah.jpg" alt="السيرة النبوية"><div class="card-body"><h3>رحلة السيرة النبوية</h3><p>تعلم السيرة بأسلوب تفاعلي من خلال أسئلة ومراحل ومسابقات.</p></div></article>
+<article class="card"><img src="adhkar.jpg" alt="الأذكار ومواقيت الصلاة"><div class="card-body"><h3>الأذكار ومواقيت الصلاة</h3><p>أذكار يومية وتنبيهات الصلاة وواجهة سهلة للاستخدام.</p></div></article>
+</div></div></section>
 
-  <section id="screens">
-    <div class="container">
-      <div class="section-title">
-        <h2>واجهات تطبيق رحلة الأنس</h2>
-        <p>الصور التي أرسلتها مضافة مباشرة داخل الموقع</p>
-      </div>
-      <div class="gallery">
-        <figure><img src="quran.jpg" alt="واجهة المصحف الكامل"><figcaption>المصحف الكامل — تلاوة وتفسير ونسخ وتكبير وتصغير</figcaption></figure>
-        <figure><img src="seerah.jpg" alt="واجهة السيرة النبوية"><figcaption>رحلة السيرة النبوية — تعلّم وتنافس واربح</figcaption></figure>
-        <figure><img src="adhkar.jpg" alt="واجهة الأذكار ومواقيت الصلاة"><figcaption>الأذكار اليومية ومواقيت الصلاة والأذان</figcaption></figure>
-        <figure><img src="features.jpg" alt="الأدوات الإضافية"><figcaption>التقويم والمسبحة والرقية الشرعية وحاسبة الزكاة</figcaption></figure>
-      </div>
-    </div>
-  </section>
+<section id="quran"><div class="container feature"><div class="feature-text">
+<h2>المصحف الكامل <span class="gold">في متناولك</span></h2><p>اقرأ واستمع للقرآن الكريم واستفد من التفسير والخصائص المساعدة على القراءة براحة.</p>
+<ul class="list"><li>تلاوة صوتية لآيات وسور القرآن</li><li>تفسير الآيات</li><li>تكبير وتصغير النص</li><li>نسخ الآية ومشاركتها بسهولة</li></ul></div>
+<div class="feature-image"><img src="quran.jpg" alt="واجهة المصحف"></div></div></section>
 
-  <section id="about">
-    <div class="container">
-      <div class="cta">
-        <h2>رحلة الأنس</h2>
-        <p>تطبيقك الإسلامي الشامل — كل ما تحتاجه في مكان واحد.</p>
-        <div class="buttons" style="justify-content:center">
-          <a class="btn" href="#top">العودة للأعلى</a>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="seerah"><div class="container feature reverse"><div class="feature-text">
+<h2>أسئلة عن <span class="gold">سيرة المصطفى ﷺ</span></h2><p>تعلّم واربح من خلال مسابقات دينية وأسئلة متنوعة عن السيرة النبوية والمعلومات الإسلامية.</p>
+<ul class="list"><li>أسئلة دينية متنوعة</li><li>مراحل ومسابقات تفاعلية</li><li>نظام نقاط ومكافآت</li><li>تجربة تعليمية ممتعة</li></ul></div>
+<div class="feature-image"><img src="seerah.jpg" alt="مسابقة السيرة النبوية"></div></div></section>
+
+<section id="more"><div class="container feature"><div class="feature-text">
+<h2>مميزات إيمانية <span class="gold">إضافية</span></h2><p>مجموعة من الأدوات اليومية التي تساعدك على تنظيم عبادتك والاستفادة من وقتك.</p>
+<ul class="list"><li>أذكار الصباح والمساء</li><li>مواقيت الصلاة والتنبيهات</li><li>المسبحة الإلكترونية</li><li>التقويم الهجري والميلادي</li><li>حاسبة الزكاة</li><li>أسماء الله الحسنى والرقية الشرعية</li></ul></div>
+<div class="feature-image"><img src="features.jpg" alt="المميزات الإضافية في التطبيق"></div></div></section>
+
+<section id="gallery"><div class="container"><div class="section-title"><h2>صور من <span class="gold">رحلة الأنس</span></h2><p>تصفح الموقع إلى الأسفل وشاهد صفحات التطبيق ومميزاته.</p></div>
+<div class="gallery">
+<figure><img src="app-home.jpg" alt="الواجهة الرئيسية"><figcaption>الواجهة الرئيسية</figcaption></figure>
+<figure><img src="quran.jpg" alt="صفحة المصحف"><figcaption>المصحف والتلاوة والتفسير</figcaption></figure>
+<figure><img src="seerah.jpg" alt="صفحة السيرة"><figcaption>المسابقة والسيرة النبوية</figcaption></figure>
+<figure><img src="adhkar.jpg" alt="الأذكار"><figcaption>الأذكار ومواقيت الصلاة</figcaption></figure>
+</div></div></section>
+
+<section><div class="container"><div class="cta"><h2>ابدأ <span class="gold">رحلتك الإيمانية</span></h2><p>رحلة الأنس — تطبيق ديني يجمع لك أهم احتياجاتك في تجربة واحدة مرتبة ومريحة.</p><a class="btn primary" href="#top">العودة إلى الأعلى ↑</a></div></div></section>
 </main>
-
-<footer>
-  <div class="container">© 2026 رحلة الأنس — جميع الحقوق محفوظة</div>
-</footer>
-
-</body>
-</html>
+<footer><div class="container"><strong>رحلة الأنس</strong> — تطبيقك الديني الشامل</div></footer>
+<script>document.querySelectorAll("nav a").forEach(a=>a.addEventListener("click",()=>document.querySelector("nav").classList.remove("open")));</script>
+</body></html>
